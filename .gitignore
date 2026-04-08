@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# IDE
+.idea/
